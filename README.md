@@ -161,6 +161,7 @@ Physical AI for Science represents the integration of embodied intelligence (rob
 | **NVIDIA PhysicsNeMo** | Framework | Open-source physics AI |
 | **Materials Project** | Database | Open materials data + ML models |
 | **AFLOW** | Database | Automatic FLOW for materials discovery |
+| **[MatterSeek](https://www.yuyaomatterseek.net/)** | Platform | A closed loop that links performance targets to synthesis routes, simulation checks and laboratory validation. |
 
 ### Chemistry
 
